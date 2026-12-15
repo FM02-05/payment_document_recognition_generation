@@ -1,0 +1,2 @@
+# payment_document_recognition_generation
+Генератор документов для обучения распознания платёжных документов
